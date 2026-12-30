@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Eddy Barbearia</title>
+<meta name="claude:search" content="Site de uma barbearia de alto luxo em Campinas, em preto e dourado. O visitante acende e apaga as luzes do salão, passeia pelo ambiente com a rolagem, tira a espuma com a navalha e monta o pedido de horário pelo WhatsApp. Landing page animada de barbearia, barbershop website.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Eddy Barbearia em Campinas: 30 anos de corte masculino, barba na navalha, cuidados faciais e corte infantil. Ambiente acolhedor e atendimento com horário marcado.">
+<meta name="keywords" content="barbearia em Campinas, barbearia premium Campinas, corte masculino Campinas, barba na navalha, degradê, corte afro, corte infantil, barbeiro com hora marcada">
+<meta property="og:title" content="Eddy Barbearia, Campinas"><meta property="og:description" content="30 anos de corte e navalha, com horário marcado."><meta property="og:image" content="img/eddy.webp"><meta property="og:type" content="website">
+<meta name="theme-color" content="#0c0805">
+<link rel="icon" href="img/i-poste.webp"><link rel="preload" as="image" href="img/hero.webp">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BarberShop","name":"Eddy Barbearia","telephone":"+55 19 97409-0051","address":{"@type":"PostalAddress","addressLocality":"Campinas","addressRegion":"SP","addressCountry":"BR"},"areaServed":"Campinas"}</script>
+<style>
+@font-face{font-family:"Grenze Gotisch";src:url(fontes/grenze.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Figtree;src:url(fontes/figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
+:root{--breu:#0c0805;--couro:#1a100a;--ouro:#e0a23c;--luz:#ffd894;--creme:#f6e9d3;--verm:#c8202a;--azul:#1f49c4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;background:var(--breu)}
+body{margin:0;color-scheme:dark;background:var(--breu);color:var(--creme);font:17px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Grenze Gotisch",Georgia,serif;font-weight:600;line-height:.98;margin:0;text-wrap:balance}
+h2{font-size:clamp(42px,6vw,76px)}p{margin:0;max-width:60ch}img{max-width:100%;display:block}
+.w{width:min(1240px,100% - 40px);margin-inline:auto}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}:focus-visible{outline:2px solid var(--luz);outline-offset:4px}
+/* botões: o ouro entra e sai em fade */
+.b{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:12px 28px;border-radius:99px;border:2px solid var(--ouro);background:#0c0805cc;color:var(--creme);font:600 23px/1.1 "Grenze Gotisch",serif;letter-spacing:.02em;text-decoration:none;text-align:center;transition:color .6s,box-shadow .8s}
+.b::before{content:"";position:absolute;inset:0;z-index:-1;border-radius:inherit;background:linear-gradient(#ffd98c,#d8922c 55%,#a9661a);opacity:0;transition:opacity .7s ease}
+.b:hover,.b:focus-visible{color:#1d0f03;box-shadow:0 0 44px #e0a23c88}.b:hover::before,.b:focus-visible::before{opacity:1}
+.b.o{color:#1d0f03}.b.o::before{opacity:1}.b.o:hover,.b.o:focus-visible{color:var(--luz)}.b.o:hover::before,.b.o:focus-visible::before{opacity:0}
+.js .f{opacity:0;transition:opacity 1.1s ease}.js .f.in{opacity:1}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}.js .f{opacity:1}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+
+<style>
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .6s}
+header.s{background:#0c0805ee}
+header .w{display:flex;align-items:center;gap:26px;height:70px}
+header img{height:54px;width:auto;opacity:0;transition:opacity .7s}header.s img{opacity:1}
+nav{margin-left:auto;display:flex;gap:26px}nav a{color:var(--creme);text-decoration:none;font:500 22px/1.2 "Grenze Gotisch",serif;padding:10px 0;opacity:.8;transition:opacity .5s,text-shadow .5s}nav a:hover{opacity:1;text-shadow:0 0 18px var(--ouro)}
+header .b{min-height:44px;padding:6px 20px}
+@media(max-width:820px){nav{display:none}header .b{margin-left:auto}}
+#topo{position:relative;height:100svh;min-height:640px;overflow:hidden;background:#050302}
+.palco{--W:max(100vw,177.8svh,1138px);position:absolute;width:var(--W);aspect-ratio:1672/941;left:max(100vw - var(--W),min(0px,50vw - var(--W)*.4));top:min(0px,(100svh - var(--W)*.5628)*.3);transform-origin:40% 40%;will-change:transform}
+.palco>*{position:absolute;inset:0;width:100%;height:100%}
+.noite{background:#040201;opacity:0;transition:opacity .9s;-webkit-mask:radial-gradient(circle at var(--x,50%) var(--y,40%),#0000 0,#000a 13%,#000 22%);mask:radial-gradient(circle at var(--x,50%) var(--y,40%),#0000 0,#000a 13%,#000 22%)}
+.off .noite{opacity:.965}.palco image{opacity:0;animation:none}.off .palco image{opacity:1;animation:neon 9s infinite}.off .lamp{opacity:0;animation:none}
+.lamp{transition:opacity .5s;animation:pulsa 5s ease-in-out infinite}.lamp:nth-of-type(2n){animation-duration:7s;animation-delay:-3s}
+@keyframes pulsa{50%{opacity:.55}}
+.neon{animation:neon 9s infinite}@keyframes neon{0%,43%,46%,49%,100%{opacity:1}44.5%,47.5%{opacity:.25}}
+.giro{animation:giro 3.6s linear infinite}@keyframes giro{to{transform:translateY(-153px)}}
+.liga .noite{animation:liga 1.9s both}@keyframes liga{0%,30%{opacity:.97}34%{opacity:.2}38%,52%{opacity:.95}56%{opacity:.1}62%{opacity:.8}100%{opacity:0}}
+.veu{position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0c0805 0,#0c080500 16%,#0c080500 48%,#0c0805e0 86%,#0c0805),linear-gradient(90deg,#0c080500 62%,#0c0805d9 86%)}
+#po{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.capa{position:absolute;inset:auto 0 clamp(26px,5vh,56px);display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:40px;align-items:end;pointer-events:none}
+.capa>*{pointer-events:auto}
+.capa h1{font-size:clamp(46px,6.6vw,94px);text-shadow:0 2px 30px #000;max-width:10em}
+.capa p{margin-top:14px;max-width:44ch;text-shadow:0 1px 12px #000}
+.lado{display:grid;gap:14px}.lado img{width:100%;filter:drop-shadow(0 10px 24px #000)}
+@media(max-width:900px){.capa{grid-template-columns:minmax(0,1fr);gap:20px}.lado{grid-template-columns:1fr 1fr}.lado img{display:none}.palco{--W:max(100vw,128svh)}.veu{background:linear-gradient(#0c0805cc 0,#0c080500 16%,#0c080500 40%,#0c0805fa 70%,#0c0805)}.js header img{opacity:1}.b{padding-inline:16px}}
+</style>
+<header><div class="w"><a href="#topo" aria-label="Eddy Barbearia, início"><img src="img/logo.webp" alt="Eddy Barbearia"></a>
+<nav><a href="#salao">O salão</a><a href="#vida">Histórias</a><a href="#servicos">Serviços</a><a href="#navalha">Navalha</a></nav><a class="b" href="#agenda">Agendar</a></div></header>
+
+<main>
+<section id="topo" class="liga">
+<div class="palco" id="palco">
+<img src="img/hero.webp" alt="Cliente na cadeira com corte degradê e barba desenhada, barbeiro sorrindo ao fundo">
+<svg viewBox="0 0 1672 941" aria-hidden="true"><defs>
+<clipPath id="cp"><path d="M141 142Q200 118 268 150L255 420Q190 406 125 416Z"/></clipPath>
+<linearGradient id="ci"><stop offset="0" stop-color="#1a0d05" stop-opacity=".75"/><stop offset=".22" stop-color="#fff" stop-opacity=".12"/><stop offset=".35" stop-color="#fff" stop-opacity=".45"/><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#1a0d05" stop-opacity=".7"/></linearGradient></defs>
+<g clip-path="url(#cp)"><path fill="#efe4d8" d="M100 100h200v350H100z"/><g class="giro" id="faixas"></g><path fill="url(#ci)" d="M124 100h144v350H124z"/></g></svg>
+<div class="noite"></div>
+<svg viewBox="0 0 1672 941" aria-hidden="true" style="mix-blend-mode:screen"><defs><radialGradient id="gl"><stop offset="0" stop-color="#ffc766" stop-opacity=".85"/><stop offset=".25" stop-color="#ff9a2e" stop-opacity=".32"/><stop offset="1" stop-color="#ff8a1e" stop-opacity="0"/></radialGradient><mask id="mc"><radialGradient id="mg"><stop offset=".55" stop-color="#fff"/><stop offset="1" stop-color="#000"/></radialGradient><ellipse cx="1340" cy="148" rx="120" ry="100" fill="url(#mg)"/></mask></defs>
+<g fill="url(#gl)"><circle class="lamp" cx="367" cy="168" r="150"/><circle class="lamp" cx="453" cy="62" r="140"/><circle class="lamp" cx="780" cy="50" r="140"/><circle class="lamp" cx="1628" cy="238" r="120"/><ellipse class="neon" cx="1340" cy="148" rx="210" ry="160" opacity=".7"/></g>
+<image href="img/hero.webp" width="1672" height="941" mask="url(#mc)"/></svg>
+</div>
+<div class="veu"></div><canvas id="po" aria-hidden="true"></canvas>
+<div class="w capa" style="left:0;right:0"><div><h1>Há 30 anos, Campinas se olha no nosso espelho</h1><p>Corte, barba e boa conversa numa casa que recebe você pelo nome. Com horário marcado, a cadeira é só sua.</p></div>
+<div class="lado"><img src="img/logo.webp" alt=""><a class="b o" href="#agenda">Agendar meu horário</a><button class="b" id="luz" type="button" aria-pressed="false">Apagar as luzes</button></div></div>
+</section>
+
+<style>
+#casa{overflow:clip;background:linear-gradient(var(--breu),var(--couro));padding-block:clamp(70px,10vw,140px)}
+#casa .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(30px,6vw,90px);align-items:center}
+.selo{position:relative;width:min(500px,100%);aspect-ratio:1;margin:auto}
+.selo>*{position:absolute;inset:0;width:100%;height:100%}.selo img{inset:15%;width:70%;height:70%;animation:tique 6s ease-in-out infinite}
+.raios{animation:roda 60s linear infinite}.anel{animation:roda 48s linear infinite reverse}
+@keyframes roda{to{transform:rotate(360deg)}}@keyframes tique{0%,86%,100%{transform:none}90%{transform:rotate(-7deg)}95%{transform:rotate(5deg)}}
+.selo text{font:600 50px "Grenze Gotisch",serif;fill:var(--luz)}
+#casa h2{margin-bottom:22px}#casa p+p{margin-top:14px}#casa p{color:#dccbb0}
+@media(max-width:820px){#casa .w{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="casa"><div class="w">
+<div class="selo f"><svg class="raios" viewBox="-300 -300 600 600" aria-hidden="true" id="raios" stroke="#6d4a20"></svg><svg class="anel" viewBox="-300 -300 600 600" role="img" aria-label="30 anos de tesoura e navalha em Campinas"><path id="arco" fill="none" d="M0 247A247 247 0 1 1 .1 247"/><text textLength="1535"><textPath href="#arco">30 anos de tesoura e navalha ✦ Campinas, São Paulo ✦ </textPath></text></svg><img src="img/emblema.webp" alt="Emblema com tesoura e navalhas cruzadas"></div>
+<div class="f"><h2>Uma casa de bairro com acabamento de alfaiate</h2><p>Trinta anos ensinam a ouvir antes de cortar. A gente aprende como o seu cabelo cresce, o que você pede quando está com pressa e o que você precisa quando não está.</p><p>Por isso o atendimento é com hora marcada: ninguém espera em pé e ninguém é apressado. O sofá é macio, a música é boa e o barbeiro conhece você.</p></div>
+</div></section>
+
+<style>
+#salao{height:420vh;position:relative}
+.cam{position:sticky;top:0;height:100svh;overflow:hidden;background:#050302}
+.pan{position:absolute;top:0;left:0;height:100%;aspect-ratio:1672/615;min-width:100vw;will-change:transform}
+.pan>*{position:absolute;inset:0;width:100%;height:100%}.pan svg{mix-blend-mode:screen}.pan svg.p2{mix-blend-mode:normal}
+.cam::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(#0c0805b3,#0c080500 22%,#0c080500 45%,#0c0805f2 92%)}
+.leg{position:absolute;z-index:2;inset:auto 0 clamp(40px,8vh,90px)}
+.leg div{grid-area:1/1;opacity:0;transition:opacity .8s;pointer-events:none}.leg .w{display:grid;align-items:end}.leg .on{opacity:1}
+.leg h2{text-shadow:0 2px 26px #000}.leg p{margin-top:12px;max-width:46ch;text-shadow:0 1px 10px #000}
+.trilho{position:absolute;z-index:2;left:0;bottom:0;height:4px;width:100%;background:linear-gradient(90deg,var(--ouro),var(--luz));transform-origin:0 0;transform:scaleX(0);box-shadow:0 0 18px var(--ouro)}
+</style>
+<section id="salao" aria-label="Passeio pelo salão"><div class="cam">
+<div class="pan" id="pan"><img src="img/salao.webp" alt="Salão da barbearia com sofá de couro, mural de um rei de perfil, cadeiras clássicas, espelhos iluminados e neon de tesoura e coroa">
+<svg class="p2" viewBox="0 0 1672 615" aria-hidden="true"><defs><clipPath id="c2"><path d="M0 42Q55 52 97 36V376H0Z"/></clipPath><linearGradient id="c3"><stop offset="0" stop-color="#0c0603" stop-opacity=".25"/><stop offset=".4" stop-color="#fff" stop-opacity=".2"/><stop offset="1" stop-color="#0c0603" stop-opacity=".85"/></linearGradient></defs><g clip-path="url(#c2)"><path fill="#e6d6c4" d="M0 0h100v400H0z"/><g class="giro" id="faixas2"></g><path fill="url(#c3)" d="M0 0h98v400H0z"/></g></svg>
+<svg viewBox="0 0 1672 615" aria-hidden="true"><g fill="url(#gl)"><circle class="lamp" cx="622" cy="176" r="120"/><circle class="lamp" cx="785" cy="126" r="150"/><circle class="lamp" cx="1088" cy="40" r="160"/><ellipse class="lamp" cx="1062" cy="225" rx="230" ry="240" opacity=".5"/><ellipse class="neon" cx="1295" cy="215" rx="130" ry="150"/><ellipse class="neon" style="animation-delay:-4s" cx="1478" cy="185" rx="170" ry="130"/></g></svg></div>
+<div class="leg"><div class="w" style="opacity:1">
+<div class="on"><h2>Pode entrar, o sofá é seu</h2><p>Couro, planta viva e luz baixa. O dia desacelera aqui na porta.</p></div>
+<div><h2>Na parede, a coroa. Na cadeira, você</h2><p>O mural lembra do que a casa acredita: todo mundo que senta aqui merece sair de cabeça erguida.</p></div>
+<div><h2>Cadeira clássica, espelho aceso</h2><p>Luz quente contornando o rosto, para o barbeiro ver cada fio e você ver o resultado de verdade.</p></div>
+<div><h2>E no fim, toalha quente</h2><p>Lavatório reclinado, silêncio se você quiser, conversa se você preferir.</p></div></div></div>
+<div class="trilho" id="trilho"></div></div></section>
+
+<style>
+#vida{height:480vh;position:relative;background:var(--couro)}
+.pal{position:sticky;top:0;height:100svh;display:grid;align-items:center;overflow:hidden;background:radial-gradient(circle at 28% 50%,#5a3210 0,#1a100a 52%)}
+.pal .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,6vw,90px);align-items:center}
+.esp{position:relative;width:min(500px,62svh,100%);aspect-ratio:1;margin:auto;border-radius:50%;background:conic-gradient(#ffe7b8 calc(var(--p,0)*1turn),#4a2f14 0);padding:12px;box-shadow:0 0 90px #ffb34d55,0 0 20px #ffcf8066}
+.esp div{position:relative;width:100%;height:100%;border-radius:50%;overflow:hidden;border:7px solid #0c0805;background:#0c0805}
+.esp img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .9s}.esp .on{opacity:1}
+.esp div::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,#0000 40%,#fff2 47%,#fff0 55%)}
+.txt{display:grid}.txt div{grid-area:1/1;opacity:0;transition:opacity .8s}.txt .on{opacity:1}
+.txt h2{margin-bottom:18px}.txt p{color:#e7d6bb;font-size:18px}
+@media(max-width:760px){.pal .w{grid-template-columns:minmax(0,1fr)}.esp{width:min(42svh,82vw)}.pal{background:radial-gradient(circle at 50% 32%,#5a3210 0,#1a100a 60%)}}
+</style>
+<section id="vida" aria-label="Uma cadeira, uma vida"><div class="pal"><div class="w">
+<div class="esp" id="esp"><div><img class="on" src="img/menino.webp" alt="Menino de perfil com corte degradê e desenho"><img src="img/corte.webp" alt="Homem jovem com black power, degradê e barba"><img src="img/dread.webp" alt="Homem de dreads presos, óculos escuros e degradê"><img src="img/barba.webp" alt="Homem reclinado durante a barba na navalha"></div></div>
+<div class="txt" id="txt">
+<div class="on"><h2>Aos seis, os pés não alcançavam o chão</h2><p>Capa até o joelho, olho arregalado no espelho e a mão do pai no ombro. O primeiro corte ninguém esquece.</p></div>
+<div><h2>Aos dezenove, o corte da primeira entrevista</h2><p>Ele entrou nervoso e saiu com a postura de quem já tinha a vaga. O barbeiro só disse: vai lá.</p></div>
+<div><h2>Aos vinte e sete, o cabelo que ele sempre quis</h2><p>Anos deixando crescer, com o desenho na lateral refeito de quinze em quinze dias. Na mesma cadeira.</p></div>
+<div><h2>Hoje ele fecha os olhos, e o filho espera no sofá</h2><p>A navalha é outra, o menino também. O cuidado é o mesmo. É assim que uma barbearia chega aos 30 anos.</p></div>
+</div></div></div></section>
+
+<style>
+#servicos{padding-block:clamp(80px,10vw,150px);background:var(--breu)}
+.ics{display:flex;flex-wrap:wrap;gap:clamp(12px,2.4vw,34px);margin:44px 0 40px}
+.ics button{padding:0;width:min(27%,158px);text-align:center;font:500 21px/1.1 "Grenze Gotisch",serif;opacity:.62;transition:opacity .6s}
+.ics img{width:100%;height:auto;border-radius:50%;margin-bottom:12px;box-shadow:0 0 0 #0000;transition:box-shadow .8s}
+.ics button:hover,.ics [aria-selected=true]{opacity:1}.ics button:hover img,.ics [aria-selected=true] img{box-shadow:0 0 50px #e0a23c99}
+.det{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--couro);border-radius:26px;overflow:hidden;min-height:430px}
+.det .im{position:relative;min-height:300px}.det .im img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.det .tx{padding:clamp(26px,4vw,56px);align-self:center}.det h3{font-size:clamp(38px,4.4vw,58px);margin-bottom:16px}.det ul{list-style:none;padding:0;margin:22px 0 30px}.det li{padding:10px 0;border-bottom:1px solid #e0a23c40}
+.det .im,.det .tx{transition:opacity .45s}.det.tr .im,.det.tr .tx{opacity:0}
+@media(max-width:760px){.det{grid-template-columns:minmax(0,1fr)}.det .im{min-height:320px}}
+</style>
+<section id="servicos"><div class="w"><h2 class="f">Escolha a ferramenta, a gente cuida do resto</h2>
+<div class="ics f" role="tablist" aria-label="Serviços" id="ics"></div>
+<div class="det f" id="det" role="tabpanel" aria-live="polite"><div class="im"><img id="dimg" src="img/corte.webp" alt=""></div><div class="tx"><h3 id="dt"></h3><p id="dp"></p><ul id="dl"></ul><a class="b" id="db" href="#agenda"></a></div></div></div></section>
+
+<style>
+#navalha{padding-block:clamp(70px,9vw,130px);background:linear-gradient(var(--breu),#2a1708 50%,var(--breu));text-align:center}
+#navalha p{margin:16px auto 34px}
+.esq{position:relative;width:min(1080px,100%);aspect-ratio:3/2;margin:auto;border-radius:22px;overflow:hidden;box-shadow:0 0 0 3px #7a5120,0 0 90px #e0a23c44}
+.esq>img,.esq canvas{position:absolute;inset:0;width:100%;height:100%}.esq canvas{touch-action:pan-y;cursor:none;transition:opacity 1.2s}
+#lam{position:absolute;left:0;top:0;width:128px;height:74px;pointer-events:none;opacity:0;transition:opacity .4s;filter:drop-shadow(0 8px 8px #0008)}
+.fim{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+</style>
+<section id="navalha"><div class="w"><h2 class="f">Passe a navalha</h2><p class="f">Tem alguém debaixo dessa espuma. Arraste para barbear e descubra quem é o dono da casa.</p>
+<div class="esq f" id="esq"><img src="img/eddy.webp" alt="Arte da Eddy Barbearia: homem de óculos e barba feita, com coroa, tesoura, navalha e poste de barbeiro"><canvas id="esp2" aria-hidden="true"></canvas>
+<svg id="lam" viewBox="0 0 128 74" aria-hidden="true"><defs><linearGradient id="aco" x2="0" y2="1"><stop stop-color="#7d8288"/><stop offset=".55" stop-color="#e9edf0"/><stop offset="1" stop-color="#fff"/></linearGradient></defs><path fill="url(#aco)" d="M2 34Q4 26 14 26H76L84 34V52H8Q2 50 2 34Z"/><path fill="#1a100a" stroke="#e0a23c" stroke-width="2" d="M74 24Q96 2 122 6Q130 12 120 18Q100 22 86 38Z"/><circle cx="82" cy="30" r="4" fill="#ffd894"/></svg></div>
+<div class="fim f"><button class="b" id="tudo" type="button">Barbear tudo</button><button class="b" id="mais" type="button">Passar espuma de novo</button></div></div></section>
+
+<style>
+#agenda{padding-block:clamp(70px,9vw,130px)}
+.ag{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(28px,5vw,70px);margin-top:44px;align-items:start}
+fieldset{border:0;padding:0;margin:0 0 34px}legend,label.n{font:600 30px "Grenze Gotisch",serif;margin-bottom:14px;padding:0;display:block}
+.op{display:flex;flex-wrap:wrap;gap:10px}.dias{flex-wrap:nowrap;overflow-x:auto;padding:4px 4px 14px;scroll-snap-type:x proximity;scrollbar-color:#7a5120 #0000}
+.op button{min-height:48px;padding:8px 18px;border-radius:14px;background:var(--couro);border:1.5px solid #5c3d1c;transition:background .5s,color .5s,border-color .5s,box-shadow .6s}
+.dias button{flex:0 0 78px;padding:10px 4px;line-height:1.25;scroll-snap-align:start;font-size:15px}.dias b{display:block;font:600 34px "Grenze Gotisch",serif}
+.op button:hover{border-color:var(--ouro);box-shadow:0 0 24px #e0a23c55}.op [aria-pressed=true]{background:var(--ouro);border-color:var(--ouro);color:#1d0f03}
+input{width:100%;min-height:54px;padding:12px 18px;border-radius:14px;border:1.5px solid #5c3d1c;background:var(--couro);color:var(--creme);font:inherit}
+.tk{position:sticky;top:96px;background:#f6e9d3;color:#24140a;border-radius:18px;padding:0 28px 30px;overflow:hidden}
+.tk::before{content:"";display:block;height:20px;margin:0 -28px 24px;background:repeating-linear-gradient(-55deg,#c8202a 0 14px,#fff 14px 28px,#1f49c4 28px 42px,#fff 42px 56px);background-size:200% 100%;}
+.tk h3{font-size:42px;margin-bottom:12px}.tk dl{margin:0 0 22px}.tk dl div{display:flex;justify-content:space-between;gap:16px;padding:11px 0;border-bottom:1px dashed #a98a5e}.tk dt{color:#6b4d2c}.tk dd{margin:0;font-weight:600;text-align:right}
+.tk .b{width:100%}.tk .b:hover{color:var(--luz);background:#0c0805}.tk p{font-size:15px;margin-top:14px;color:#5a3f24}
+@media(max-width:860px){.ag{grid-template-columns:minmax(0,1fr)}.tk{position:static}}
+footer{border-top:1px solid #5c3d1c;padding:60px 0 100px;background:#070402}
+footer .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:center}footer img{width:min(300px,100%)}footer a{color:var(--luz)}footer p+p{margin-top:12px}footer .k{color:#b39a76;font-size:15px}
+@media(max-width:700px){footer .w{grid-template-columns:minmax(0,1fr)}}
+.zap{position:fixed;z-index:19;right:18px;bottom:18px;width:60px;height:60px;border-radius:50%;background:#1faa53;display:grid;place-items:center;box-shadow:0 6px 24px #000a;opacity:0;pointer-events:none;transition:box-shadow .6s,opacity .6s}header.s~.zap{opacity:1;pointer-events:auto}.zap:hover{box-shadow:0 0 40px #1faa53}
+</style>
+<section id="agenda"><div class="w"><h2 class="f">Guarde a sua cadeira</h2>
+<div class="ag"><div>
+<fieldset><legend>O que vamos fazer?</legend><div class="op" id="os"></div></fieldset>
+<fieldset><legend>Que dia fica bom?</legend><div class="op dias" id="od"></div></fieldset>
+<fieldset><legend>Qual horário você prefere?</legend><div class="op" id="oh"></div></fieldset>
+<label class="n" for="nome">Como a gente te chama?</label><input id="nome" autocomplete="given-name" placeholder="Seu nome" maxlength="60"></div>
+<div class="tk"><h3>Seu horário</h3><dl><div><dt>Serviço</dt><dd id="ts"></dd></div><div><dt>Dia</dt><dd id="td"></dd></div><div><dt>Hora</dt><dd id="th"></dd></div><div><dt>Nome</dt><dd id="tn"></dd></div></dl>
+<a class="b o" id="env" href="https://wa.me/5519974090051" target="_blank" rel="noopener">Pedir pelo WhatsApp</a><p>O pedido abre pronto no WhatsApp (19) 97409-0051. A cadeira fica reservada quando a barbearia confirmar.</p></div></div></div></section>
+</main>
+<footer><div class="w"><img src="img/logo.webp" alt="Eddy Barbearia"><div><p>Campinas, São Paulo. Atendimento com horário marcado.</p><p>WhatsApp <a href="https://wa.me/5519974090051" target="_blank" rel="noopener">(19) 97409-0051</a></p><p class="k">Barbearia em Campinas para corte masculino, degradê, corte afro, barba na navalha, cuidados faciais e corte infantil.</p></div></div></footer>
+<a class="zap" href="https://wa.me/5519974090051" target="_blank" rel="noopener" aria-label="Falar no WhatsApp"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.1-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.200 8.200 0 1 1 12 20.200Zm4.500-6.100c-.2-.1-1.500-.7-1.700-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.200-.3.200-.5.100-1.500-.7-2.500-1.300-3.400-3-.3-.4.300-.4.700-1.300.1-.2 0-.3 0-.500l-.8-1.800c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.100-.7.300-.9.900-1.100 2-.3 3.500 1.300 2.300 3 3.900 5.500 4.800 1.700.7 2.300.6 3.100.500.5-.1 1.500-.6 1.700-1.200.2-.6.200-1.100.1-1.200l-1.200-.100Z"/></svg></a>
+
+<script>
+{
+const $=i=>document.getElementById(i),RM=matchMedia('(prefers-reduced-motion:reduce)').matches,lim=(v,a,b)=>Math.min(b,Math.max(a,v));
+// postes de barbeiro
+const fx=(x,w,s)=>{let h='';for(let i=-1;i<7;i++){const y=i*76.5;h+=`<path fill="${i&1?'#c8202a':'#1f49c4'}" d="M${x} ${y+s}L${x+w} ${y}V${y+38}L${x} ${y+s+38}Z"/>`}return h};
+$('faixas').innerHTML=fx(100,190,115);$('faixas2').innerHTML=fx(-10,120,72);
+$('raios').innerHTML=Array.from({length:72},(_,i)=>`<path transform="rotate(${i*5})" d="M0 ${-60-(i%2)*30}V${i%3?-205:-218}" stroke-width="${i%2?1:2}"/>`).join('');
+
+// luzes
+const topo=$('topo'),luz=$('luz'),palco=$('palco'),noite=palco.querySelector('.noite');
+setTimeout(()=>topo.classList.remove('liga'),2000);
+luz.onclick=()=>{const o=topo.classList.toggle('off');topo.classList.remove('liga');luz.textContent=o?'Acender as luzes':'Apagar as luzes';luz.setAttribute('aria-pressed',o)};
+topo.addEventListener('pointermove',e=>{const r=palco.getBoundingClientRect();noite.style.setProperty('--x',(e.clientX-r.left)/r.width*100+'%');noite.style.setProperty('--y',(e.clientY-r.top)/r.height*100+'%')});
+
+// poeira dourada na luz
+const po=$('po'),pc=po.getContext('2d');let gr=[],vis=true;
+const med=()=>{po.width=po.clientWidth;po.height=po.clientHeight;gr=Array.from({length:Math.min(70,po.width/14)},()=>({x:Math.random()*po.width,y:Math.random()*po.height,r:.6+Math.random()*1.9,v:.1+Math.random()*.35,f:Math.random()*6}))};
+med();
+const pinta=t=>{if(vis){pc.clearRect(0,0,po.width,po.height);pc.fillStyle='#ffcf80';for(const g of gr){g.y-=g.v;g.x+=Math.sin(t/1800+g.f)*.25;if(g.y<-5)g.y=po.height+5;pc.globalAlpha=.25+.35*Math.sin(t/900+g.f);if(pc.globalAlpha>0&&Math.sin(t/900+g.f)>-.7){pc.beginPath();pc.arc(g.x,g.y,g.r,0,7);pc.fill()}}}requestAnimationFrame(pinta)};
+if(!RM)requestAnimationFrame(pinta);
+const visO=new IntersectionObserver(e=>vis=e[0].isIntersecting);visO.observe(topo);
+
+// rolagem
+const cab=document.querySelector('header'),sal=$('salao'),pan=$('pan'),vida=$('vida'),leg=[...document.querySelectorAll('.leg .w>div')],tx=[...$('txt').children],es=[...document.querySelectorAll('#esp img')];
+const prog=s=>lim(-s.getBoundingClientRect().top/(s.offsetHeight-innerHeight),0,1);
+const liga=(l,p)=>{const k=Math.min(l.length-1,Math.floor(p*l.length));l.forEach((x,i)=>x.classList.toggle('on',i===k))};
+let mira=0,cam=0,rod=false;
+const passo=()=>{cam+=(mira-cam)*(RM?1:.12);const fim=Math.abs(mira-cam)<.0004;if(fim)cam=mira;pan.style.transform=`translate3d(${-cam*(pan.offsetWidth-innerWidth)}px,0,0)`;if(fim)rod=false;else requestAnimationFrame(passo)};
+const rola=()=>{const y=scrollY;cab.classList.toggle('s',y>innerHeight*.6);if(!RM&&y<innerHeight)palco.style.transform=`scale(${1+y/innerHeight*.18})`;
+mira=prog(sal);liga(leg,mira);$('trilho').style.transform=`scaleX(${mira})`;if(!rod){rod=true;requestAnimationFrame(passo)}
+const v=prog(vida);liga(tx,v);liga(es,v);$('esp').style.setProperty('--p',v)};
+addEventListener('scroll',rola,{passive:true});addEventListener('resize',()=>{med();rola()});rola();
+const fO=new IntersectionObserver(l=>l.forEach(e=>e.target.classList.toggle('in',e.isIntersecting)),{threshold:.08});
+document.querySelectorAll('.f').forEach(e=>fO.observe(e));
+
+// serviços
+const S=[['tesoura','Corte exclusivo','corte','Conversa primeiro, máquina depois. O corte respeita o desenho do seu rosto e o jeito que o fio cresce.',['Análise do rosto e do fio','Degradê, tesoura ou os dois','Lavagem e finalização']],
+['barba','Barba premium','barba','Cadeira reclinada, toalha quente e lâmina nova. Quinze minutos em que ninguém te chama.',['Toalha quente e espuma no pincel','Contorno feito na navalha','Óleo e balm no final']],
+['facial','Cuidados faciais','kit','Pele limpa muda o rosto inteiro. Um cuidado simples, sem frescura e sem pressa.',['Limpeza e esfoliação','Máscara e hidratação','Sobrancelha alinhada']],
+['navalha','Desenho na navalha','dread','Risco, listra ou traço exclusivo na lateral. Combinado antes, feito à mão livre.',['Ideia desenhada com você','Traço na máquina e na navalha','Também para dreads e tranças']],
+['pente','Corte infantil','menino','Paciência é parte do serviço. A primeira vez na cadeira merece virar lembrança boa.',['No tempo da criança','Desenhos que ela escolhe','Pai e filho no mesmo horário']],
+['secador','Dia especial','kit','Casamento, formatura, estreia. Você chega cedo, senta e sai pronto para a foto.',['Corte, barba e pele','Finalização para o dia todo','Horário reservado só para você']]];
+const E={s:0,d:0,h:'10:00'};let vez;
+const troca=(i,ja)=>{[...$('ics').children].forEach((b,k)=>b.setAttribute('aria-selected',k===i));const d=$('det'),p=()=>{const s=S[i];$('dimg').src=`img/${s[2]}.webp`;$('dt').textContent=s[1];$('dp').textContent=s[3];$('dl').innerHTML=s[4].map(x=>`<li>${x}</li>`).join('');$('db').textContent='Agendar '+s[1].toLowerCase();$('db').onclick=()=>{E.s=i;tick()};d.classList.remove('tr')};clearTimeout(vez);if(ja)p();else{d.classList.add('tr');vez=setTimeout(p,430)}};
+$('ics').innerHTML=S.map(s=>`<button type="button" role="tab"><img src="img/i-${s[0]}.webp" alt="" width="192" height="192">${s[1]}</button>`).join('');
+[...$('ics').children].forEach((b,i)=>b.onclick=()=>troca(i));troca(0,true);
+
+// espuma e navalha
+const cv=$('esp2'),c=cv.getContext('2d',{willReadFrequently:true}),lam=$('lam'),W=cv.width=900,H=cv.height=600;let ult=null,n=0,feito=false,mexeu=false;
+const espuma=()=>{feito=false;cv.style.opacity=1;cv.style.pointerEvents='';c.globalCompositeOperation='source-over';c.fillStyle='#efe9df';c.fillRect(0,0,W,H);for(let i=0;i<620;i++){const x=Math.random()*W,y=Math.random()*H,r=14+Math.random()*46,g=c.createRadialGradient(x-r*.3,y-r*.4,r*.1,x,y,r);g.addColorStop(0,'#fffefb');g.addColorStop(.7,'#f3ede3cc');g.addColorStop(1,'#cfc3b200');c.fillStyle=g;c.beginPath();c.arc(x,y,r,0,7);c.fill()}};
+const limpa=()=>{feito=true;cv.style.opacity=0;cv.style.pointerEvents='none';lam.style.opacity=0};
+const corta=(x,y)=>{const a=ult||[x,y];c.globalCompositeOperation='destination-out';c.lineWidth=92;c.lineCap='round';c.beginPath();c.moveTo(...a);c.lineTo(x+.1,y);c.stroke();ult=[x,y];lam.style.opacity=1;lam.style.transform=`translate(${x/W*cv.clientWidth-40}px,${y/H*cv.clientHeight-40}px)`;
+if(++n%14===0){const d=c.getImageData(0,0,W,H).data;let v=0,t=0;for(let i=3;i<d.length;i+=1600){t++;if(d[i]<40)v++}if(v/t>.62)limpa()}};
+const pos=e=>{const r=cv.getBoundingClientRect();return[(e.clientX-r.left)/r.width*W,(e.clientY-r.top)/r.height*H]};
+cv.addEventListener('pointerdown',e=>{mexeu=true;ult=null;corta(...pos(e))});
+cv.addEventListener('pointermove',e=>{if(feito)return;if(e.pointerType==='mouse'&&!e.buttons){mexeu=true;ult=null;const[x,y]=pos(e);lam.style.opacity=1;lam.style.transform=`translate(${x/W*cv.clientWidth-40}px,${y/H*cv.clientHeight-40}px)`;return}corta(...pos(e))});
+cv.addEventListener('pointerleave',()=>{ult=null;lam.style.opacity=0});cv.addEventListener('pointerup',()=>ult=null);
+espuma();$('tudo').onclick=limpa;$('mais').onclick=()=>{mexeu=true;ult=null;espuma()};
+const demo=()=>{let k=0;const g=()=>{if(mexeu||feito)return;k+=RM?1:.011;const a=Math.min(1,k);corta(W*(.3+.42*a),H*(.2+.05*Math.sin(a*5)));if(a<1)requestAnimationFrame(g);else{ult=null;setTimeout(()=>mexeu||(lam.style.opacity=0),500)}};ult=null;if(RM)corta(W*.3,H*.2);g()};
+const dO=new IntersectionObserver(e=>{if(e[0].isIntersecting){dO.disconnect();setTimeout(demo,500)}},{threshold:.45});dO.observe($('esq'));
+
+// agenda
+const dias=[],hj=new Date();for(let i=1;dias.length<14;i++){const d=new Date(hj.getFullYear(),hj.getMonth(),hj.getDate()+i),f=d.getDate()+'/'+(d.getMonth()+1);if(d.getDay()&&f!=='1/1'&&f!=='25/12')dias.push(d)}
+const sem=['dom','seg','ter','qua','qui','sex','sáb'],hs=['09:00','10:00','11:00','13:00','14:00','15:00','16:00','17:00','18:00','19:00'];
+const mk=(id,l,k)=>{$(id).innerHTML=l.map(x=>`<button type="button">${x}</button>`).join('');[...$(id).children].forEach((b,i)=>b.onclick=()=>{E[k]=k==='h'?hs[i]:i;tick()})};
+mk('os',S.map(s=>s[1]),'s');mk('od',dias.map(d=>`${sem[d.getDay()]}<b>${d.getDate()}</b>${d.toLocaleDateString('pt-BR',{month:'short'}).replace('.','')}`),'d');mk('oh',hs,'h');
+const marca=(id,i)=>[...$(id).children].forEach((b,k)=>b.setAttribute('aria-pressed',k===i));
+function tick(){marca('os',E.s);marca('od',E.d);marca('oh',hs.indexOf(E.h));const no=$('nome').value.trim(),d=dias[E.d].toLocaleDateString('pt-BR',{weekday:'long',day:'numeric',month:'long'});
+$('ts').textContent=S[E.s][1];$('td').textContent=d;$('th').textContent=E.h;$('tn').textContent=no||'Falta preencher';
+$('env').href='https://wa.me/5519974090051?text='+encodeURIComponent(`Olá, Eddy Barbearia! ${no?'Aqui é '+no+'. ':''}Quero agendar ${S[E.s][1].toLowerCase()} para ${d}, às ${E.h}. Tem horário?`)}
+$('nome').oninput=tick;tick();
+const hot=window.claude?.hot;hot?.snapshot?.(()=>({...E,n:$('nome').value}));hot?.ready?.(d=>{if(d&&d.h){E.s=d.s|0;E.d=Math.min(d.d|0,13);E.h=d.h;$('nome').value=d.n||'';tick()}});
+}
+</script>
+</body>
+</html>
